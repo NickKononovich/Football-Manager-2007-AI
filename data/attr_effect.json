@@ -1,0 +1,3254 @@
+{
+ "date": "2007-05-22",
+ "players": 52365,
+ "lines": {
+  "вратарь": {
+   "n": 4608,
+   "all": {
+    "Acceleration": {
+     "per5": 0.016,
+     "corr": 0.037,
+     "n": 1577,
+     "sure": false
+    },
+    "AerialAbility": {
+     "per5": -0.006,
+     "corr": -0.014,
+     "n": 1577,
+     "sure": false
+    },
+    "Aggression": {
+     "per5": 0.006,
+     "corr": 0.02,
+     "n": 1577,
+     "sure": false
+    },
+    "Agility": {
+     "per5": 0.036,
+     "corr": 0.071,
+     "n": 1577,
+     "sure": true
+    },
+    "Anticipation": {
+     "per5": 0.009,
+     "corr": 0.017,
+     "n": 1577,
+     "sure": false
+    },
+    "Balance": {
+     "per5": 0.04,
+     "corr": 0.077,
+     "n": 1577,
+     "sure": true
+    },
+    "Bravery": {
+     "per5": 0.028,
+     "corr": 0.043,
+     "n": 1577,
+     "sure": false
+    },
+    "CommandOfArea": {
+     "per5": 0.026,
+     "corr": 0.046,
+     "n": 1577,
+     "sure": false
+    },
+    "Communication": {
+     "per5": 0.008,
+     "corr": 0.015,
+     "n": 1577,
+     "sure": false
+    },
+    "Composure": {
+     "per5": 0.02,
+     "corr": 0.035,
+     "n": 1577,
+     "sure": false
+    },
+    "Concentration": {
+     "per5": 0.024,
+     "corr": 0.04,
+     "n": 1577,
+     "sure": false
+    },
+    "Corners": {
+     "per5": 0.008,
+     "corr": 0.059,
+     "n": 1577,
+     "sure": false
+    },
+    "Creativity": {
+     "per5": 0.022,
+     "corr": 0.066,
+     "n": 1577,
+     "sure": true
+    },
+    "Crossing": {
+     "per5": -0.0,
+     "corr": -0.0,
+     "n": 1577,
+     "sure": false
+    },
+    "Decisions": {
+     "per5": 0.0,
+     "corr": 0.001,
+     "n": 1577,
+     "sure": false
+    },
+    "Determination": {
+     "per5": 0.039,
+     "corr": 0.051,
+     "n": 1577,
+     "sure": false
+    },
+    "Dribbling": {
+     "per5": -0.003,
+     "corr": -0.027,
+     "n": 1577,
+     "sure": false
+    },
+    "Eccentricity": {
+     "per5": -0.0,
+     "corr": -0.0,
+     "n": 1577,
+     "sure": false
+    },
+    "Finishing": {
+     "per5": 0.013,
+     "corr": 0.047,
+     "n": 1577,
+     "sure": false
+    },
+    "FirstTouch": {
+     "per5": 0.003,
+     "corr": 0.033,
+     "n": 1577,
+     "sure": false
+    },
+    "Flair": {
+     "per5": 0.006,
+     "corr": 0.05,
+     "n": 1577,
+     "sure": false
+    },
+    "FreeKicks": {
+     "per5": 0.0,
+     "corr": 0.0,
+     "n": 1577,
+     "sure": false
+    },
+    "Handling": {
+     "per5": 0.074,
+     "corr": 0.122,
+     "n": 1577,
+     "sure": true
+    },
+    "Heading": {
+     "per5": 0.001,
+     "corr": 0.011,
+     "n": 1577,
+     "sure": false
+    },
+    "Influence": {
+     "per5": -0.001,
+     "corr": -0.003,
+     "n": 1577,
+     "sure": false
+    },
+    "Jumping": {
+     "per5": 0.017,
+     "corr": 0.041,
+     "n": 1577,
+     "sure": false
+    },
+    "Kicking": {
+     "per5": 0.035,
+     "corr": 0.063,
+     "n": 1577,
+     "sure": false
+    },
+    "LongShots": {
+     "per5": 0.012,
+     "corr": 0.041,
+     "n": 1577,
+     "sure": false
+    },
+    "LongThrows": {
+     "per5": -0.001,
+     "corr": -0.009,
+     "n": 1577,
+     "sure": false
+    },
+    "Marking": {
+     "per5": 0.012,
+     "corr": 0.043,
+     "n": 1577,
+     "sure": false
+    },
+    "NaturalFitness": {
+     "per5": 0.004,
+     "corr": 0.009,
+     "n": 1577,
+     "sure": false
+    },
+    "OffTheBall": {
+     "per5": 0.004,
+     "corr": 0.036,
+     "n": 1577,
+     "sure": false
+    },
+    "OneOnOnes": {
+     "per5": 0.015,
+     "corr": 0.029,
+     "n": 1577,
+     "sure": false
+    },
+    "Pace": {
+     "per5": 0.024,
+     "corr": 0.061,
+     "n": 1577,
+     "sure": false
+    },
+    "Passing": {
+     "per5": 0.005,
+     "corr": 0.018,
+     "n": 1577,
+     "sure": false
+    },
+    "PenaltyTaking": {
+     "per5": 0.001,
+     "corr": 0.011,
+     "n": 1577,
+     "sure": false
+    },
+    "Positioning": {
+     "per5": 0.022,
+     "corr": 0.039,
+     "n": 1577,
+     "sure": false
+    },
+    "Reflexes": {
+     "per5": 0.049,
+     "corr": 0.082,
+     "n": 1577,
+     "sure": true
+    },
+    "RushingOut": {
+     "per5": 0.009,
+     "corr": 0.014,
+     "n": 1577,
+     "sure": false
+    },
+    "Stamina": {
+     "per5": -0.003,
+     "corr": -0.012,
+     "n": 1577,
+     "sure": false
+    },
+    "Strength": {
+     "per5": 0.004,
+     "corr": 0.007,
+     "n": 1577,
+     "sure": false
+    },
+    "Tackling": {
+     "per5": 0.002,
+     "corr": 0.007,
+     "n": 1577,
+     "sure": false
+    },
+    "Teamwork": {
+     "per5": -0.003,
+     "corr": -0.031,
+     "n": 1577,
+     "sure": false
+    },
+    "Technique": {
+     "per5": 0.001,
+     "corr": 0.006,
+     "n": 1577,
+     "sure": false
+    },
+    "TendencyToPunch": {
+     "per5": -0.013,
+     "corr": -0.035,
+     "n": 1577,
+     "sure": false
+    },
+    "Throwing": {
+     "per5": 0.009,
+     "corr": 0.019,
+     "n": 1577,
+     "sure": false
+    },
+    "WorkRate": {
+     "per5": -0.011,
+     "corr": -0.077,
+     "n": 1577,
+     "sure": true
+    }
+   },
+   "rating": [
+    [
+     "Handling",
+     {
+      "per5": 0.074,
+      "corr": 0.122,
+      "n": 1577,
+      "sure": true
+     }
+    ],
+    [
+     "Reflexes",
+     {
+      "per5": 0.049,
+      "corr": 0.082,
+      "n": 1577,
+      "sure": true
+     }
+    ],
+    [
+     "Balance",
+     {
+      "per5": 0.04,
+      "corr": 0.077,
+      "n": 1577,
+      "sure": true
+     }
+    ],
+    [
+     "Agility",
+     {
+      "per5": 0.036,
+      "corr": 0.071,
+      "n": 1577,
+      "sure": true
+     }
+    ],
+    [
+     "Creativity",
+     {
+      "per5": 0.022,
+      "corr": 0.066,
+      "n": 1577,
+      "sure": true
+     }
+    ],
+    [
+     "WorkRate",
+     {
+      "per5": -0.011,
+      "corr": -0.077,
+      "n": 1577,
+      "sure": true
+     }
+    ]
+   ]
+  },
+  "центральный защитник": {
+   "n": 11405,
+   "all": {
+    "Acceleration": {
+     "per5": 0.007,
+     "corr": 0.012,
+     "n": 10694,
+     "sure": false
+    },
+    "AerialAbility": {
+     "per5": 0.002,
+     "corr": 0.002,
+     "n": 10694,
+     "sure": false
+    },
+    "Aggression": {
+     "per5": 0.012,
+     "corr": 0.04,
+     "n": 10694,
+     "sure": true
+    },
+    "Agility": {
+     "per5": 0.02,
+     "corr": 0.029,
+     "n": 10694,
+     "sure": true
+    },
+    "Anticipation": {
+     "per5": 0.224,
+     "corr": 0.344,
+     "n": 10694,
+     "sure": true
+    },
+    "Balance": {
+     "per5": 0.06,
+     "corr": 0.125,
+     "n": 10694,
+     "sure": true
+    },
+    "Bravery": {
+     "per5": 0.011,
+     "corr": 0.025,
+     "n": 10694,
+     "sure": true
+    },
+    "CommandOfArea": {
+     "per5": -0.001,
+     "corr": -0.008,
+     "n": 10694,
+     "sure": false
+    },
+    "Communication": {
+     "per5": -0.001,
+     "corr": -0.007,
+     "n": 10694,
+     "sure": false
+    },
+    "Composure": {
+     "per5": 0.131,
+     "corr": 0.23,
+     "n": 10694,
+     "sure": true
+    },
+    "Concentration": {
+     "per5": 0.056,
+     "corr": 0.091,
+     "n": 10694,
+     "sure": true
+    },
+    "Corners": {
+     "per5": -0.001,
+     "corr": -0.008,
+     "n": 10694,
+     "sure": false
+    },
+    "Creativity": {
+     "per5": 0.0,
+     "corr": 0.001,
+     "n": 10694,
+     "sure": false
+    },
+    "Crossing": {
+     "per5": -0.004,
+     "corr": -0.03,
+     "n": 10694,
+     "sure": true
+    },
+    "Decisions": {
+     "per5": 0.045,
+     "corr": 0.077,
+     "n": 10694,
+     "sure": true
+    },
+    "Determination": {
+     "per5": 0.039,
+     "corr": 0.071,
+     "n": 10694,
+     "sure": true
+    },
+    "Dribbling": {
+     "per5": -0.004,
+     "corr": -0.03,
+     "n": 10694,
+     "sure": true
+    },
+    "Eccentricity": {
+     "per5": 0.006,
+     "corr": 0.006,
+     "n": 10694,
+     "sure": false
+    },
+    "Finishing": {
+     "per5": -0.003,
+     "corr": -0.028,
+     "n": 10694,
+     "sure": true
+    },
+    "FirstTouch": {
+     "per5": 0.016,
+     "corr": 0.058,
+     "n": 10694,
+     "sure": true
+    },
+    "Flair": {
+     "per5": 0.042,
+     "corr": 0.118,
+     "n": 10694,
+     "sure": true
+    },
+    "FreeKicks": {
+     "per5": 0.001,
+     "corr": 0.005,
+     "n": 10694,
+     "sure": false
+    },
+    "Handling": {
+     "per5": -0.007,
+     "corr": -0.007,
+     "n": 10694,
+     "sure": false
+    },
+    "Heading": {
+     "per5": 0.073,
+     "corr": 0.148,
+     "n": 10694,
+     "sure": true
+    },
+    "Influence": {
+     "per5": 0.02,
+     "corr": 0.066,
+     "n": 10694,
+     "sure": true
+    },
+    "Jumping": {
+     "per5": 0.012,
+     "corr": 0.026,
+     "n": 10694,
+     "sure": true
+    },
+    "Kicking": {
+     "per5": 0.004,
+     "corr": 0.004,
+     "n": 10694,
+     "sure": false
+    },
+    "LongShots": {
+     "per5": -0.003,
+     "corr": -0.02,
+     "n": 10694,
+     "sure": false
+    },
+    "LongThrows": {
+     "per5": 0.0,
+     "corr": 0.002,
+     "n": 10694,
+     "sure": false
+    },
+    "Marking": {
+     "per5": 0.091,
+     "corr": 0.151,
+     "n": 10694,
+     "sure": true
+    },
+    "NaturalFitness": {
+     "per5": 0.025,
+     "corr": 0.059,
+     "n": 10694,
+     "sure": true
+    },
+    "OffTheBall": {
+     "per5": 0.004,
+     "corr": 0.019,
+     "n": 10694,
+     "sure": false
+    },
+    "OneOnOnes": {
+     "per5": -0.001,
+     "corr": -0.001,
+     "n": 10694,
+     "sure": false
+    },
+    "Pace": {
+     "per5": 0.005,
+     "corr": 0.009,
+     "n": 10694,
+     "sure": false
+    },
+    "Passing": {
+     "per5": 0.032,
+     "corr": 0.109,
+     "n": 10694,
+     "sure": true
+    },
+    "PenaltyTaking": {
+     "per5": -0.002,
+     "corr": -0.018,
+     "n": 10694,
+     "sure": false
+    },
+    "Positioning": {
+     "per5": 0.158,
+     "corr": 0.256,
+     "n": 10694,
+     "sure": true
+    },
+    "Reflexes": {
+     "per5": 0.011,
+     "corr": 0.04,
+     "n": 10694,
+     "sure": true
+    },
+    "RushingOut": {
+     "per5": -0.003,
+     "corr": -0.025,
+     "n": 10694,
+     "sure": false
+    },
+    "Stamina": {
+     "per5": 0.045,
+     "corr": 0.083,
+     "n": 10694,
+     "sure": true
+    },
+    "Strength": {
+     "per5": 0.026,
+     "corr": 0.05,
+     "n": 10694,
+     "sure": true
+    },
+    "Tackling": {
+     "per5": 0.159,
+     "corr": 0.251,
+     "n": 10694,
+     "sure": true
+    },
+    "Teamwork": {
+     "per5": 0.041,
+     "corr": 0.097,
+     "n": 10694,
+     "sure": true
+    },
+    "Technique": {
+     "per5": -0.0,
+     "corr": -0.001,
+     "n": 10694,
+     "sure": false
+    },
+    "TendencyToPunch": {
+     "per5": 0.002,
+     "corr": 0.002,
+     "n": 10694,
+     "sure": false
+    },
+    "Throwing": {
+     "per5": -0.016,
+     "corr": -0.016,
+     "n": 10694,
+     "sure": false
+    },
+    "WorkRate": {
+     "per5": 0.084,
+     "corr": 0.141,
+     "n": 10694,
+     "sure": true
+    }
+   },
+   "rating": [
+    [
+     "Anticipation",
+     {
+      "per5": 0.224,
+      "corr": 0.344,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Positioning",
+     {
+      "per5": 0.158,
+      "corr": 0.256,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Tackling",
+     {
+      "per5": 0.159,
+      "corr": 0.251,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Composure",
+     {
+      "per5": 0.131,
+      "corr": 0.23,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Marking",
+     {
+      "per5": 0.091,
+      "corr": 0.151,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Heading",
+     {
+      "per5": 0.073,
+      "corr": 0.148,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "WorkRate",
+     {
+      "per5": 0.084,
+      "corr": 0.141,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Balance",
+     {
+      "per5": 0.06,
+      "corr": 0.125,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Flair",
+     {
+      "per5": 0.042,
+      "corr": 0.118,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Passing",
+     {
+      "per5": 0.032,
+      "corr": 0.109,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Teamwork",
+     {
+      "per5": 0.041,
+      "corr": 0.097,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Concentration",
+     {
+      "per5": 0.056,
+      "corr": 0.091,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Stamina",
+     {
+      "per5": 0.045,
+      "corr": 0.083,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Decisions",
+     {
+      "per5": 0.045,
+      "corr": 0.077,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Determination",
+     {
+      "per5": 0.039,
+      "corr": 0.071,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Influence",
+     {
+      "per5": 0.02,
+      "corr": 0.066,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "NaturalFitness",
+     {
+      "per5": 0.025,
+      "corr": 0.059,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "FirstTouch",
+     {
+      "per5": 0.016,
+      "corr": 0.058,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Strength",
+     {
+      "per5": 0.026,
+      "corr": 0.05,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Aggression",
+     {
+      "per5": 0.012,
+      "corr": 0.04,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Reflexes",
+     {
+      "per5": 0.011,
+      "corr": 0.04,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Agility",
+     {
+      "per5": 0.02,
+      "corr": 0.029,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Jumping",
+     {
+      "per5": 0.012,
+      "corr": 0.026,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Bravery",
+     {
+      "per5": 0.011,
+      "corr": 0.025,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Finishing",
+     {
+      "per5": -0.003,
+      "corr": -0.028,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Crossing",
+     {
+      "per5": -0.004,
+      "corr": -0.03,
+      "n": 10694,
+      "sure": true
+     }
+    ],
+    [
+     "Dribbling",
+     {
+      "per5": -0.004,
+      "corr": -0.03,
+      "n": 10694,
+      "sure": true
+     }
+    ]
+   ]
+  },
+  "крайний защитник": {
+   "n": 7070,
+   "all": {
+    "Acceleration": {
+     "per5": 0.006,
+     "corr": 0.009,
+     "n": 5682,
+     "sure": false
+    },
+    "AerialAbility": {
+     "per5": -0.022,
+     "corr": -0.022,
+     "n": 5682,
+     "sure": false
+    },
+    "Aggression": {
+     "per5": 0.003,
+     "corr": 0.008,
+     "n": 5682,
+     "sure": false
+    },
+    "Agility": {
+     "per5": 0.016,
+     "corr": 0.022,
+     "n": 5682,
+     "sure": false
+    },
+    "Anticipation": {
+     "per5": 0.19,
+     "corr": 0.26,
+     "n": 5682,
+     "sure": true
+    },
+    "Balance": {
+     "per5": 0.047,
+     "corr": 0.083,
+     "n": 5682,
+     "sure": true
+    },
+    "Bravery": {
+     "per5": -0.011,
+     "corr": -0.025,
+     "n": 5682,
+     "sure": false
+    },
+    "CommandOfArea": {
+     "per5": 0.003,
+     "corr": 0.021,
+     "n": 5682,
+     "sure": false
+    },
+    "Communication": {
+     "per5": -0.001,
+     "corr": -0.009,
+     "n": 5682,
+     "sure": false
+    },
+    "Composure": {
+     "per5": 0.093,
+     "corr": 0.142,
+     "n": 5682,
+     "sure": true
+    },
+    "Concentration": {
+     "per5": 0.07,
+     "corr": 0.107,
+     "n": 5682,
+     "sure": true
+    },
+    "Corners": {
+     "per5": 0.014,
+     "corr": 0.046,
+     "n": 5682,
+     "sure": true
+    },
+    "Creativity": {
+     "per5": 0.012,
+     "corr": 0.034,
+     "n": 5682,
+     "sure": false
+    },
+    "Crossing": {
+     "per5": 0.033,
+     "corr": 0.095,
+     "n": 5682,
+     "sure": true
+    },
+    "Decisions": {
+     "per5": 0.022,
+     "corr": 0.038,
+     "n": 5682,
+     "sure": true
+    },
+    "Determination": {
+     "per5": 0.031,
+     "corr": 0.056,
+     "n": 5682,
+     "sure": true
+    },
+    "Dribbling": {
+     "per5": 0.0,
+     "corr": 0.002,
+     "n": 5682,
+     "sure": false
+    },
+    "Eccentricity": {
+     "per5": -0.007,
+     "corr": -0.007,
+     "n": 5682,
+     "sure": false
+    },
+    "Finishing": {
+     "per5": -0.004,
+     "corr": -0.026,
+     "n": 5682,
+     "sure": false
+    },
+    "FirstTouch": {
+     "per5": 0.032,
+     "corr": 0.077,
+     "n": 5682,
+     "sure": true
+    },
+    "Flair": {
+     "per5": 0.041,
+     "corr": 0.124,
+     "n": 5682,
+     "sure": true
+    },
+    "FreeKicks": {
+     "per5": -0.002,
+     "corr": -0.01,
+     "n": 5682,
+     "sure": false
+    },
+    "Handling": {
+     "per5": 0.0,
+     "corr": 0.0,
+     "n": 5682,
+     "sure": false
+    },
+    "Heading": {
+     "per5": 0.013,
+     "corr": 0.044,
+     "n": 5682,
+     "sure": true
+    },
+    "Influence": {
+     "per5": 0.013,
+     "corr": 0.042,
+     "n": 5682,
+     "sure": true
+    },
+    "Jumping": {
+     "per5": 0.005,
+     "corr": 0.014,
+     "n": 5682,
+     "sure": false
+    },
+    "Kicking": {
+     "per5": 0.004,
+     "corr": 0.004,
+     "n": 5682,
+     "sure": false
+    },
+    "LongShots": {
+     "per5": 0.001,
+     "corr": 0.007,
+     "n": 5682,
+     "sure": false
+    },
+    "LongThrows": {
+     "per5": 0.012,
+     "corr": 0.041,
+     "n": 5682,
+     "sure": true
+    },
+    "Marking": {
+     "per5": 0.08,
+     "corr": 0.123,
+     "n": 5682,
+     "sure": true
+    },
+    "NaturalFitness": {
+     "per5": 0.018,
+     "corr": 0.04,
+     "n": 5682,
+     "sure": true
+    },
+    "OffTheBall": {
+     "per5": 0.027,
+     "corr": 0.078,
+     "n": 5682,
+     "sure": true
+    },
+    "OneOnOnes": {
+     "per5": 0.016,
+     "corr": 0.018,
+     "n": 5682,
+     "sure": false
+    },
+    "Pace": {
+     "per5": 0.002,
+     "corr": 0.003,
+     "n": 5682,
+     "sure": false
+    },
+    "Passing": {
+     "per5": 0.078,
+     "corr": 0.182,
+     "n": 5682,
+     "sure": true
+    },
+    "PenaltyTaking": {
+     "per5": -0.002,
+     "corr": -0.014,
+     "n": 5682,
+     "sure": false
+    },
+    "Positioning": {
+     "per5": 0.114,
+     "corr": 0.176,
+     "n": 5682,
+     "sure": true
+    },
+    "Reflexes": {
+     "per5": 0.0,
+     "corr": 0.001,
+     "n": 5682,
+     "sure": false
+    },
+    "RushingOut": {
+     "per5": -0.003,
+     "corr": -0.021,
+     "n": 5682,
+     "sure": false
+    },
+    "Stamina": {
+     "per5": 0.036,
+     "corr": 0.065,
+     "n": 5682,
+     "sure": true
+    },
+    "Strength": {
+     "per5": 0.026,
+     "corr": 0.053,
+     "n": 5682,
+     "sure": true
+    },
+    "Tackling": {
+     "per5": 0.098,
+     "corr": 0.143,
+     "n": 5682,
+     "sure": true
+    },
+    "Teamwork": {
+     "per5": 0.036,
+     "corr": 0.066,
+     "n": 5682,
+     "sure": true
+    },
+    "Technique": {
+     "per5": 0.053,
+     "corr": 0.134,
+     "n": 5682,
+     "sure": true
+    },
+    "TendencyToPunch": {
+     "per5": 0.011,
+     "corr": 0.01,
+     "n": 5682,
+     "sure": false
+    },
+    "Throwing": {
+     "per5": -0.034,
+     "corr": -0.033,
+     "n": 5682,
+     "sure": false
+    },
+    "WorkRate": {
+     "per5": 0.068,
+     "corr": 0.108,
+     "n": 5682,
+     "sure": true
+    }
+   },
+   "rating": [
+    [
+     "Anticipation",
+     {
+      "per5": 0.19,
+      "corr": 0.26,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Passing",
+     {
+      "per5": 0.078,
+      "corr": 0.182,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Positioning",
+     {
+      "per5": 0.114,
+      "corr": 0.176,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Tackling",
+     {
+      "per5": 0.098,
+      "corr": 0.143,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Composure",
+     {
+      "per5": 0.093,
+      "corr": 0.142,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Technique",
+     {
+      "per5": 0.053,
+      "corr": 0.134,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Flair",
+     {
+      "per5": 0.041,
+      "corr": 0.124,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Marking",
+     {
+      "per5": 0.08,
+      "corr": 0.123,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "WorkRate",
+     {
+      "per5": 0.068,
+      "corr": 0.108,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Concentration",
+     {
+      "per5": 0.07,
+      "corr": 0.107,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Crossing",
+     {
+      "per5": 0.033,
+      "corr": 0.095,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Balance",
+     {
+      "per5": 0.047,
+      "corr": 0.083,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "OffTheBall",
+     {
+      "per5": 0.027,
+      "corr": 0.078,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "FirstTouch",
+     {
+      "per5": 0.032,
+      "corr": 0.077,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Teamwork",
+     {
+      "per5": 0.036,
+      "corr": 0.066,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Stamina",
+     {
+      "per5": 0.036,
+      "corr": 0.065,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Determination",
+     {
+      "per5": 0.031,
+      "corr": 0.056,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Strength",
+     {
+      "per5": 0.026,
+      "corr": 0.053,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Corners",
+     {
+      "per5": 0.014,
+      "corr": 0.046,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Heading",
+     {
+      "per5": 0.013,
+      "corr": 0.044,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Influence",
+     {
+      "per5": 0.013,
+      "corr": 0.042,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "LongThrows",
+     {
+      "per5": 0.012,
+      "corr": 0.041,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "NaturalFitness",
+     {
+      "per5": 0.018,
+      "corr": 0.04,
+      "n": 5682,
+      "sure": true
+     }
+    ],
+    [
+     "Decisions",
+     {
+      "per5": 0.022,
+      "corr": 0.038,
+      "n": 5682,
+      "sure": true
+     }
+    ]
+   ]
+  },
+  "центр поля": {
+   "n": 13180,
+   "all": {
+    "Acceleration": {
+     "per5": 0.048,
+     "corr": 0.066,
+     "n": 12593,
+     "sure": true
+    },
+    "AerialAbility": {
+     "per5": -0.006,
+     "corr": -0.005,
+     "n": 12593,
+     "sure": false
+    },
+    "Aggression": {
+     "per5": -0.011,
+     "corr": -0.031,
+     "n": 12593,
+     "sure": true
+    },
+    "Agility": {
+     "per5": 0.063,
+     "corr": 0.075,
+     "n": 12593,
+     "sure": true
+    },
+    "Anticipation": {
+     "per5": 0.09,
+     "corr": 0.115,
+     "n": 12593,
+     "sure": true
+    },
+    "Balance": {
+     "per5": 0.041,
+     "corr": 0.065,
+     "n": 12593,
+     "sure": true
+    },
+    "Bravery": {
+     "per5": 0.007,
+     "corr": 0.013,
+     "n": 12593,
+     "sure": false
+    },
+    "CommandOfArea": {
+     "per5": 0.001,
+     "corr": 0.005,
+     "n": 12593,
+     "sure": false
+    },
+    "Communication": {
+     "per5": 0.001,
+     "corr": 0.007,
+     "n": 12593,
+     "sure": false
+    },
+    "Composure": {
+     "per5": 0.11,
+     "corr": 0.143,
+     "n": 12593,
+     "sure": true
+    },
+    "Concentration": {
+     "per5": 0.054,
+     "corr": 0.069,
+     "n": 12593,
+     "sure": true
+    },
+    "Corners": {
+     "per5": 0.027,
+     "corr": 0.069,
+     "n": 12593,
+     "sure": true
+    },
+    "Creativity": {
+     "per5": 0.038,
+     "corr": 0.052,
+     "n": 12593,
+     "sure": true
+    },
+    "Crossing": {
+     "per5": 0.018,
+     "corr": 0.073,
+     "n": 12593,
+     "sure": true
+    },
+    "Decisions": {
+     "per5": 0.08,
+     "corr": 0.098,
+     "n": 12593,
+     "sure": true
+    },
+    "Determination": {
+     "per5": 0.017,
+     "corr": 0.028,
+     "n": 12593,
+     "sure": true
+    },
+    "Dribbling": {
+     "per5": 0.097,
+     "corr": 0.195,
+     "n": 12593,
+     "sure": true
+    },
+    "Eccentricity": {
+     "per5": -0.016,
+     "corr": -0.014,
+     "n": 12593,
+     "sure": false
+    },
+    "Finishing": {
+     "per5": 0.083,
+     "corr": 0.17,
+     "n": 12593,
+     "sure": true
+    },
+    "FirstTouch": {
+     "per5": 0.1,
+     "corr": 0.133,
+     "n": 12593,
+     "sure": true
+    },
+    "Flair": {
+     "per5": 0.095,
+     "corr": 0.231,
+     "n": 12593,
+     "sure": true
+    },
+    "FreeKicks": {
+     "per5": 0.012,
+     "corr": 0.044,
+     "n": 12593,
+     "sure": true
+    },
+    "Handling": {
+     "per5": -0.009,
+     "corr": -0.008,
+     "n": 12593,
+     "sure": false
+    },
+    "Heading": {
+     "per5": 0.011,
+     "corr": 0.046,
+     "n": 12593,
+     "sure": true
+    },
+    "Influence": {
+     "per5": 0.007,
+     "corr": 0.021,
+     "n": 12593,
+     "sure": false
+    },
+    "Jumping": {
+     "per5": 0.001,
+     "corr": 0.001,
+     "n": 12593,
+     "sure": false
+    },
+    "Kicking": {
+     "per5": -0.011,
+     "corr": -0.01,
+     "n": 12593,
+     "sure": false
+    },
+    "LongShots": {
+     "per5": 0.041,
+     "corr": 0.065,
+     "n": 12593,
+     "sure": true
+    },
+    "LongThrows": {
+     "per5": 0.004,
+     "corr": 0.015,
+     "n": 12593,
+     "sure": false
+    },
+    "Marking": {
+     "per5": 0.007,
+     "corr": 0.017,
+     "n": 12593,
+     "sure": false
+    },
+    "NaturalFitness": {
+     "per5": 0.016,
+     "corr": 0.032,
+     "n": 12593,
+     "sure": true
+    },
+    "OffTheBall": {
+     "per5": 0.16,
+     "corr": 0.244,
+     "n": 12593,
+     "sure": true
+    },
+    "OneOnOnes": {
+     "per5": -0.013,
+     "corr": -0.014,
+     "n": 12593,
+     "sure": false
+    },
+    "Pace": {
+     "per5": 0.035,
+     "corr": 0.047,
+     "n": 12593,
+     "sure": true
+    },
+    "Passing": {
+     "per5": 0.16,
+     "corr": 0.209,
+     "n": 12593,
+     "sure": true
+    },
+    "PenaltyTaking": {
+     "per5": 0.013,
+     "corr": 0.056,
+     "n": 12593,
+     "sure": true
+    },
+    "Positioning": {
+     "per5": 0.014,
+     "corr": 0.022,
+     "n": 12593,
+     "sure": false
+    },
+    "Reflexes": {
+     "per5": 0.006,
+     "corr": 0.019,
+     "n": 12593,
+     "sure": false
+    },
+    "RushingOut": {
+     "per5": -0.0,
+     "corr": -0.002,
+     "n": 12593,
+     "sure": false
+    },
+    "Stamina": {
+     "per5": 0.013,
+     "corr": 0.02,
+     "n": 12593,
+     "sure": false
+    },
+    "Strength": {
+     "per5": 0.002,
+     "corr": 0.004,
+     "n": 12593,
+     "sure": false
+    },
+    "Tackling": {
+     "per5": -0.043,
+     "corr": -0.096,
+     "n": 12593,
+     "sure": true
+    },
+    "Teamwork": {
+     "per5": -0.028,
+     "corr": -0.047,
+     "n": 12593,
+     "sure": true
+    },
+    "Technique": {
+     "per5": 0.103,
+     "corr": 0.149,
+     "n": 12593,
+     "sure": true
+    },
+    "TendencyToPunch": {
+     "per5": -0.032,
+     "corr": -0.028,
+     "n": 12593,
+     "sure": true
+    },
+    "Throwing": {
+     "per5": 0.007,
+     "corr": 0.007,
+     "n": 12593,
+     "sure": false
+    },
+    "WorkRate": {
+     "per5": -0.015,
+     "corr": -0.021,
+     "n": 12593,
+     "sure": false
+    }
+   },
+   "rating": [
+    [
+     "OffTheBall",
+     {
+      "per5": 0.16,
+      "corr": 0.244,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Flair",
+     {
+      "per5": 0.095,
+      "corr": 0.231,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Passing",
+     {
+      "per5": 0.16,
+      "corr": 0.209,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Dribbling",
+     {
+      "per5": 0.097,
+      "corr": 0.195,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Finishing",
+     {
+      "per5": 0.083,
+      "corr": 0.17,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Technique",
+     {
+      "per5": 0.103,
+      "corr": 0.149,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Composure",
+     {
+      "per5": 0.11,
+      "corr": 0.143,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "FirstTouch",
+     {
+      "per5": 0.1,
+      "corr": 0.133,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Anticipation",
+     {
+      "per5": 0.09,
+      "corr": 0.115,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Decisions",
+     {
+      "per5": 0.08,
+      "corr": 0.098,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Agility",
+     {
+      "per5": 0.063,
+      "corr": 0.075,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Crossing",
+     {
+      "per5": 0.018,
+      "corr": 0.073,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Concentration",
+     {
+      "per5": 0.054,
+      "corr": 0.069,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Corners",
+     {
+      "per5": 0.027,
+      "corr": 0.069,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Acceleration",
+     {
+      "per5": 0.048,
+      "corr": 0.066,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Balance",
+     {
+      "per5": 0.041,
+      "corr": 0.065,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "LongShots",
+     {
+      "per5": 0.041,
+      "corr": 0.065,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "PenaltyTaking",
+     {
+      "per5": 0.013,
+      "corr": 0.056,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Creativity",
+     {
+      "per5": 0.038,
+      "corr": 0.052,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Pace",
+     {
+      "per5": 0.035,
+      "corr": 0.047,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Heading",
+     {
+      "per5": 0.011,
+      "corr": 0.046,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "FreeKicks",
+     {
+      "per5": 0.012,
+      "corr": 0.044,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "NaturalFitness",
+     {
+      "per5": 0.016,
+      "corr": 0.032,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Determination",
+     {
+      "per5": 0.017,
+      "corr": 0.028,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "TendencyToPunch",
+     {
+      "per5": -0.032,
+      "corr": -0.028,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Aggression",
+     {
+      "per5": -0.011,
+      "corr": -0.031,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Teamwork",
+     {
+      "per5": -0.028,
+      "corr": -0.047,
+      "n": 12593,
+      "sure": true
+     }
+    ],
+    [
+     "Tackling",
+     {
+      "per5": -0.043,
+      "corr": -0.096,
+      "n": 12593,
+      "sure": true
+     }
+    ]
+   ]
+  },
+  "фланг": {
+   "n": 7058,
+   "all": {
+    "Acceleration": {
+     "per5": 0.007,
+     "corr": 0.01,
+     "n": 5703,
+     "sure": false
+    },
+    "AerialAbility": {
+     "per5": -0.028,
+     "corr": -0.027,
+     "n": 5703,
+     "sure": false
+    },
+    "Aggression": {
+     "per5": -0.008,
+     "corr": -0.024,
+     "n": 5703,
+     "sure": false
+    },
+    "Agility": {
+     "per5": 0.052,
+     "corr": 0.065,
+     "n": 5703,
+     "sure": true
+    },
+    "Anticipation": {
+     "per5": 0.087,
+     "corr": 0.141,
+     "n": 5703,
+     "sure": true
+    },
+    "Balance": {
+     "per5": 0.051,
+     "corr": 0.087,
+     "n": 5703,
+     "sure": true
+    },
+    "Bravery": {
+     "per5": 0.034,
+     "corr": 0.068,
+     "n": 5703,
+     "sure": true
+    },
+    "CommandOfArea": {
+     "per5": -0.002,
+     "corr": -0.013,
+     "n": 5703,
+     "sure": false
+    },
+    "Communication": {
+     "per5": -0.001,
+     "corr": -0.009,
+     "n": 5703,
+     "sure": false
+    },
+    "Composure": {
+     "per5": 0.059,
+     "corr": 0.1,
+     "n": 5703,
+     "sure": true
+    },
+    "Concentration": {
+     "per5": 0.041,
+     "corr": 0.063,
+     "n": 5703,
+     "sure": true
+    },
+    "Corners": {
+     "per5": 0.016,
+     "corr": 0.046,
+     "n": 5703,
+     "sure": true
+    },
+    "Creativity": {
+     "per5": 0.081,
+     "corr": 0.122,
+     "n": 5703,
+     "sure": true
+    },
+    "Crossing": {
+     "per5": 0.071,
+     "corr": 0.112,
+     "n": 5703,
+     "sure": true
+    },
+    "Decisions": {
+     "per5": 0.077,
+     "corr": 0.125,
+     "n": 5703,
+     "sure": true
+    },
+    "Determination": {
+     "per5": 0.04,
+     "corr": 0.069,
+     "n": 5703,
+     "sure": true
+    },
+    "Dribbling": {
+     "per5": 0.13,
+     "corr": 0.19,
+     "n": 5703,
+     "sure": true
+    },
+    "Eccentricity": {
+     "per5": 0.003,
+     "corr": 0.003,
+     "n": 5703,
+     "sure": false
+    },
+    "Finishing": {
+     "per5": 0.054,
+     "corr": 0.14,
+     "n": 5703,
+     "sure": true
+    },
+    "FirstTouch": {
+     "per5": 0.072,
+     "corr": 0.114,
+     "n": 5703,
+     "sure": true
+    },
+    "Flair": {
+     "per5": 0.089,
+     "corr": 0.21,
+     "n": 5703,
+     "sure": true
+    },
+    "FreeKicks": {
+     "per5": 0.004,
+     "corr": 0.017,
+     "n": 5703,
+     "sure": false
+    },
+    "Handling": {
+     "per5": 0.002,
+     "corr": 0.002,
+     "n": 5703,
+     "sure": false
+    },
+    "Heading": {
+     "per5": 0.002,
+     "corr": 0.009,
+     "n": 5703,
+     "sure": false
+    },
+    "Influence": {
+     "per5": 0.01,
+     "corr": 0.031,
+     "n": 5703,
+     "sure": false
+    },
+    "Jumping": {
+     "per5": 0.005,
+     "corr": 0.015,
+     "n": 5703,
+     "sure": false
+    },
+    "Kicking": {
+     "per5": -0.026,
+     "corr": -0.025,
+     "n": 5703,
+     "sure": false
+    },
+    "LongShots": {
+     "per5": 0.029,
+     "corr": 0.08,
+     "n": 5703,
+     "sure": true
+    },
+    "LongThrows": {
+     "per5": 0.006,
+     "corr": 0.021,
+     "n": 5703,
+     "sure": false
+    },
+    "Marking": {
+     "per5": -0.008,
+     "corr": -0.028,
+     "n": 5703,
+     "sure": false
+    },
+    "NaturalFitness": {
+     "per5": 0.014,
+     "corr": 0.03,
+     "n": 5703,
+     "sure": false
+    },
+    "OffTheBall": {
+     "per5": 0.141,
+     "corr": 0.214,
+     "n": 5703,
+     "sure": true
+    },
+    "OneOnOnes": {
+     "per5": -0.031,
+     "corr": -0.035,
+     "n": 5703,
+     "sure": true
+    },
+    "Pace": {
+     "per5": 0.036,
+     "corr": 0.052,
+     "n": 5703,
+     "sure": true
+    },
+    "Passing": {
+     "per5": 0.135,
+     "corr": 0.227,
+     "n": 5703,
+     "sure": true
+    },
+    "PenaltyTaking": {
+     "per5": 0.002,
+     "corr": 0.011,
+     "n": 5703,
+     "sure": false
+    },
+    "Positioning": {
+     "per5": 0.015,
+     "corr": 0.04,
+     "n": 5703,
+     "sure": true
+    },
+    "Reflexes": {
+     "per5": 0.016,
+     "corr": 0.053,
+     "n": 5703,
+     "sure": true
+    },
+    "RushingOut": {
+     "per5": -0.001,
+     "corr": -0.009,
+     "n": 5703,
+     "sure": false
+    },
+    "Stamina": {
+     "per5": 0.035,
+     "corr": 0.061,
+     "n": 5703,
+     "sure": true
+    },
+    "Strength": {
+     "per5": 0.013,
+     "corr": 0.031,
+     "n": 5703,
+     "sure": false
+    },
+    "Tackling": {
+     "per5": -0.005,
+     "corr": -0.016,
+     "n": 5703,
+     "sure": false
+    },
+    "Teamwork": {
+     "per5": -0.007,
+     "corr": -0.015,
+     "n": 5703,
+     "sure": false
+    },
+    "Technique": {
+     "per5": 0.128,
+     "corr": 0.186,
+     "n": 5703,
+     "sure": true
+    },
+    "TendencyToPunch": {
+     "per5": -0.037,
+     "corr": -0.034,
+     "n": 5703,
+     "sure": false
+    },
+    "Throwing": {
+     "per5": -0.004,
+     "corr": -0.004,
+     "n": 5703,
+     "sure": false
+    },
+    "WorkRate": {
+     "per5": 0.014,
+     "corr": 0.022,
+     "n": 5703,
+     "sure": false
+    }
+   },
+   "rating": [
+    [
+     "Passing",
+     {
+      "per5": 0.135,
+      "corr": 0.227,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "OffTheBall",
+     {
+      "per5": 0.141,
+      "corr": 0.214,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Flair",
+     {
+      "per5": 0.089,
+      "corr": 0.21,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Dribbling",
+     {
+      "per5": 0.13,
+      "corr": 0.19,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Technique",
+     {
+      "per5": 0.128,
+      "corr": 0.186,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Anticipation",
+     {
+      "per5": 0.087,
+      "corr": 0.141,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Finishing",
+     {
+      "per5": 0.054,
+      "corr": 0.14,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Decisions",
+     {
+      "per5": 0.077,
+      "corr": 0.125,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Creativity",
+     {
+      "per5": 0.081,
+      "corr": 0.122,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "FirstTouch",
+     {
+      "per5": 0.072,
+      "corr": 0.114,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Crossing",
+     {
+      "per5": 0.071,
+      "corr": 0.112,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Composure",
+     {
+      "per5": 0.059,
+      "corr": 0.1,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Balance",
+     {
+      "per5": 0.051,
+      "corr": 0.087,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "LongShots",
+     {
+      "per5": 0.029,
+      "corr": 0.08,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Determination",
+     {
+      "per5": 0.04,
+      "corr": 0.069,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Bravery",
+     {
+      "per5": 0.034,
+      "corr": 0.068,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Agility",
+     {
+      "per5": 0.052,
+      "corr": 0.065,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Concentration",
+     {
+      "per5": 0.041,
+      "corr": 0.063,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Stamina",
+     {
+      "per5": 0.035,
+      "corr": 0.061,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Reflexes",
+     {
+      "per5": 0.016,
+      "corr": 0.053,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Pace",
+     {
+      "per5": 0.036,
+      "corr": 0.052,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Corners",
+     {
+      "per5": 0.016,
+      "corr": 0.046,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "Positioning",
+     {
+      "per5": 0.015,
+      "corr": 0.04,
+      "n": 5703,
+      "sure": true
+     }
+    ],
+    [
+     "OneOnOnes",
+     {
+      "per5": -0.031,
+      "corr": -0.035,
+      "n": 5703,
+      "sure": true
+     }
+    ]
+   ]
+  },
+  "нападение": {
+   "n": 9044,
+   "all": {
+    "Acceleration": {
+     "per5": 0.008,
+     "corr": 0.015,
+     "n": 8036,
+     "sure": false
+    },
+    "AerialAbility": {
+     "per5": -0.013,
+     "corr": -0.014,
+     "n": 8036,
+     "sure": false
+    },
+    "Aggression": {
+     "per5": -0.004,
+     "corr": -0.014,
+     "n": 8036,
+     "sure": false
+    },
+    "Agility": {
+     "per5": 0.03,
+     "corr": 0.051,
+     "n": 8036,
+     "sure": true
+    },
+    "Anticipation": {
+     "per5": 0.118,
+     "corr": 0.208,
+     "n": 8036,
+     "sure": true
+    },
+    "Balance": {
+     "per5": 0.062,
+     "corr": 0.128,
+     "n": 8036,
+     "sure": true
+    },
+    "Bravery": {
+     "per5": 0.041,
+     "corr": 0.098,
+     "n": 8036,
+     "sure": true
+    },
+    "CommandOfArea": {
+     "per5": -0.002,
+     "corr": -0.018,
+     "n": 8036,
+     "sure": false
+    },
+    "Communication": {
+     "per5": -0.002,
+     "corr": -0.02,
+     "n": 8036,
+     "sure": false
+    },
+    "Composure": {
+     "per5": 0.055,
+     "corr": 0.104,
+     "n": 8036,
+     "sure": true
+    },
+    "Concentration": {
+     "per5": 0.084,
+     "corr": 0.145,
+     "n": 8036,
+     "sure": true
+    },
+    "Corners": {
+     "per5": 0.01,
+     "corr": 0.036,
+     "n": 8036,
+     "sure": true
+    },
+    "Creativity": {
+     "per5": 0.028,
+     "corr": 0.081,
+     "n": 8036,
+     "sure": true
+    },
+    "Crossing": {
+     "per5": 0.007,
+     "corr": 0.024,
+     "n": 8036,
+     "sure": false
+    },
+    "Decisions": {
+     "per5": 0.095,
+     "corr": 0.168,
+     "n": 8036,
+     "sure": true
+    },
+    "Determination": {
+     "per5": 0.036,
+     "corr": 0.073,
+     "n": 8036,
+     "sure": true
+    },
+    "Dribbling": {
+     "per5": 0.067,
+     "corr": 0.128,
+     "n": 8036,
+     "sure": true
+    },
+    "Eccentricity": {
+     "per5": 0.002,
+     "corr": 0.002,
+     "n": 8036,
+     "sure": false
+    },
+    "Finishing": {
+     "per5": 0.095,
+     "corr": 0.17,
+     "n": 8036,
+     "sure": true
+    },
+    "FirstTouch": {
+     "per5": 0.052,
+     "corr": 0.09,
+     "n": 8036,
+     "sure": true
+    },
+    "Flair": {
+     "per5": 0.026,
+     "corr": 0.072,
+     "n": 8036,
+     "sure": true
+    },
+    "FreeKicks": {
+     "per5": 0.007,
+     "corr": 0.037,
+     "n": 8036,
+     "sure": true
+    },
+    "Handling": {
+     "per5": -0.034,
+     "corr": -0.038,
+     "n": 8036,
+     "sure": true
+    },
+    "Heading": {
+     "per5": 0.052,
+     "corr": 0.115,
+     "n": 8036,
+     "sure": true
+    },
+    "Influence": {
+     "per5": 0.004,
+     "corr": 0.013,
+     "n": 8036,
+     "sure": false
+    },
+    "Jumping": {
+     "per5": 0.012,
+     "corr": 0.041,
+     "n": 8036,
+     "sure": true
+    },
+    "Kicking": {
+     "per5": 0.0,
+     "corr": 0.0,
+     "n": 8036,
+     "sure": false
+    },
+    "LongShots": {
+     "per5": 0.017,
+     "corr": 0.053,
+     "n": 8036,
+     "sure": true
+    },
+    "LongThrows": {
+     "per5": 0.003,
+     "corr": 0.019,
+     "n": 8036,
+     "sure": false
+    },
+    "Marking": {
+     "per5": 0.001,
+     "corr": 0.003,
+     "n": 8036,
+     "sure": false
+    },
+    "NaturalFitness": {
+     "per5": 0.016,
+     "corr": 0.04,
+     "n": 8036,
+     "sure": true
+    },
+    "OffTheBall": {
+     "per5": 0.088,
+     "corr": 0.16,
+     "n": 8036,
+     "sure": true
+    },
+    "OneOnOnes": {
+     "per5": -0.013,
+     "corr": -0.017,
+     "n": 8036,
+     "sure": false
+    },
+    "Pace": {
+     "per5": 0.017,
+     "corr": 0.032,
+     "n": 8036,
+     "sure": true
+    },
+    "Passing": {
+     "per5": 0.05,
+     "corr": 0.14,
+     "n": 8036,
+     "sure": true
+    },
+    "PenaltyTaking": {
+     "per5": 0.006,
+     "corr": 0.038,
+     "n": 8036,
+     "sure": true
+    },
+    "Positioning": {
+     "per5": 0.05,
+     "corr": 0.116,
+     "n": 8036,
+     "sure": true
+    },
+    "Reflexes": {
+     "per5": 0.01,
+     "corr": 0.041,
+     "n": 8036,
+     "sure": true
+    },
+    "RushingOut": {
+     "per5": -0.003,
+     "corr": -0.025,
+     "n": 8036,
+     "sure": false
+    },
+    "Stamina": {
+     "per5": 0.065,
+     "corr": 0.128,
+     "n": 8036,
+     "sure": true
+    },
+    "Strength": {
+     "per5": 0.027,
+     "corr": 0.067,
+     "n": 8036,
+     "sure": true
+    },
+    "Tackling": {
+     "per5": -0.003,
+     "corr": -0.02,
+     "n": 8036,
+     "sure": false
+    },
+    "Teamwork": {
+     "per5": 0.024,
+     "corr": 0.062,
+     "n": 8036,
+     "sure": true
+    },
+    "Technique": {
+     "per5": 0.063,
+     "corr": 0.111,
+     "n": 8036,
+     "sure": true
+    },
+    "TendencyToPunch": {
+     "per5": -0.002,
+     "corr": -0.002,
+     "n": 8036,
+     "sure": false
+    },
+    "Throwing": {
+     "per5": -0.026,
+     "corr": -0.029,
+     "n": 8036,
+     "sure": true
+    },
+    "WorkRate": {
+     "per5": 0.031,
+     "corr": 0.06,
+     "n": 8036,
+     "sure": true
+    }
+   },
+   "rating": [
+    [
+     "Anticipation",
+     {
+      "per5": 0.118,
+      "corr": 0.208,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Finishing",
+     {
+      "per5": 0.095,
+      "corr": 0.17,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Decisions",
+     {
+      "per5": 0.095,
+      "corr": 0.168,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "OffTheBall",
+     {
+      "per5": 0.088,
+      "corr": 0.16,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Concentration",
+     {
+      "per5": 0.084,
+      "corr": 0.145,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Passing",
+     {
+      "per5": 0.05,
+      "corr": 0.14,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Balance",
+     {
+      "per5": 0.062,
+      "corr": 0.128,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Dribbling",
+     {
+      "per5": 0.067,
+      "corr": 0.128,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Stamina",
+     {
+      "per5": 0.065,
+      "corr": 0.128,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Positioning",
+     {
+      "per5": 0.05,
+      "corr": 0.116,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Heading",
+     {
+      "per5": 0.052,
+      "corr": 0.115,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Technique",
+     {
+      "per5": 0.063,
+      "corr": 0.111,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Composure",
+     {
+      "per5": 0.055,
+      "corr": 0.104,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Bravery",
+     {
+      "per5": 0.041,
+      "corr": 0.098,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "FirstTouch",
+     {
+      "per5": 0.052,
+      "corr": 0.09,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Creativity",
+     {
+      "per5": 0.028,
+      "corr": 0.081,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Determination",
+     {
+      "per5": 0.036,
+      "corr": 0.073,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Flair",
+     {
+      "per5": 0.026,
+      "corr": 0.072,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Strength",
+     {
+      "per5": 0.027,
+      "corr": 0.067,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Teamwork",
+     {
+      "per5": 0.024,
+      "corr": 0.062,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "WorkRate",
+     {
+      "per5": 0.031,
+      "corr": 0.06,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "LongShots",
+     {
+      "per5": 0.017,
+      "corr": 0.053,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Agility",
+     {
+      "per5": 0.03,
+      "corr": 0.051,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Jumping",
+     {
+      "per5": 0.012,
+      "corr": 0.041,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Reflexes",
+     {
+      "per5": 0.01,
+      "corr": 0.041,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "NaturalFitness",
+     {
+      "per5": 0.016,
+      "corr": 0.04,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "PenaltyTaking",
+     {
+      "per5": 0.006,
+      "corr": 0.038,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "FreeKicks",
+     {
+      "per5": 0.007,
+      "corr": 0.037,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Corners",
+     {
+      "per5": 0.01,
+      "corr": 0.036,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Pace",
+     {
+      "per5": 0.017,
+      "corr": 0.032,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Throwing",
+     {
+      "per5": -0.026,
+      "corr": -0.029,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Handling",
+     {
+      "per5": -0.034,
+      "corr": -0.038,
+      "n": 8036,
+      "sure": true
+     }
+    ]
+   ],
+   "goals": [
+    [
+     "Anticipation",
+     {
+      "per5": 0.047,
+      "corr": 0.169,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Finishing",
+     {
+      "per5": 0.046,
+      "corr": 0.169,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Heading",
+     {
+      "per5": 0.037,
+      "corr": 0.165,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Stamina",
+     {
+      "per5": 0.041,
+      "corr": 0.165,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Decisions",
+     {
+      "per5": 0.039,
+      "corr": 0.144,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Strength",
+     {
+      "per5": 0.027,
+      "corr": 0.14,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Balance",
+     {
+      "per5": 0.033,
+      "corr": 0.138,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Concentration",
+     {
+      "per5": 0.033,
+      "corr": 0.117,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Dribbling",
+     {
+      "per5": 0.027,
+      "corr": 0.107,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Bravery",
+     {
+      "per5": 0.021,
+      "corr": 0.101,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Composure",
+     {
+      "per5": 0.024,
+      "corr": 0.094,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Positioning",
+     {
+      "per5": 0.019,
+      "corr": 0.092,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Determination",
+     {
+      "per5": 0.02,
+      "corr": 0.08,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "FirstTouch",
+     {
+      "per5": 0.023,
+      "corr": 0.08,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "OffTheBall",
+     {
+      "per5": 0.021,
+      "corr": 0.077,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Jumping",
+     {
+      "per5": 0.011,
+      "corr": 0.074,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Technique",
+     {
+      "per5": 0.019,
+      "corr": 0.067,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "NaturalFitness",
+     {
+      "per5": 0.011,
+      "corr": 0.057,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "WorkRate",
+     {
+      "per5": 0.014,
+      "corr": 0.057,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Creativity",
+     {
+      "per5": 0.008,
+      "corr": 0.048,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Pace",
+     {
+      "per5": 0.011,
+      "corr": 0.042,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "LongShots",
+     {
+      "per5": 0.006,
+      "corr": 0.04,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Passing",
+     {
+      "per5": 0.007,
+      "corr": 0.04,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Flair",
+     {
+      "per5": 0.007,
+      "corr": 0.038,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "Agility",
+     {
+      "per5": 0.01,
+      "corr": 0.034,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "PenaltyTaking",
+     {
+      "per5": 0.003,
+      "corr": 0.032,
+      "n": 8036,
+      "sure": true
+     }
+    ],
+    [
+     "CommandOfArea",
+     {
+      "per5": -0.002,
+      "corr": -0.036,
+      "n": 8036,
+      "sure": true
+     }
+    ]
+   ]
+  }
+ }
+}

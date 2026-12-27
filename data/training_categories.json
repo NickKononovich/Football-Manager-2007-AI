@@ -1,0 +1,75 @@
+{
+ "Strength": [
+  "NaturalFitness",
+  "Stamina",
+  "Strength",
+  "WorkRate"
+ ],
+ "Aerobic": [
+  "Acceleration",
+  "Agility",
+  "Balance",
+  "Jumping",
+  "Pace",
+  "Reflexes"
+ ],
+ "Goalkeeping": [
+  "AerialAbility",
+  "Handling",
+  "Kicking",
+  "Throwing",
+  "OneOnOnes"
+ ],
+ "Tactics": [
+  "Anticipation",
+  "Decisions",
+  "Positioning",
+  "OffTheBall",
+  "Teamwork",
+  "CommandOfArea",
+  "Communication",
+  "RushingOut"
+ ],
+ "Ball Control": [
+  "Dribbling",
+  "FirstTouch",
+  "Technique",
+  "Flair",
+  "Heading"
+ ],
+ "Defending": [
+  "Tackling",
+  "Marking",
+  "Concentration"
+ ],
+ "Attacking": [
+  "Passing",
+  "Creativity"
+ ],
+ "Shooting": [
+  "Finishing",
+  "LongShots",
+  "Composure"
+ ],
+ "Set Pieces": [
+  "Crossing",
+  "Corners",
+  "FreeKicks",
+  "PenaltyTaking",
+  "LongThrows"
+ ],
+ "_source": "таблица 0x15EA160 (10 байт на категорию, индексы атрибутов = смещение поля игрока − 0x1C), прочитано из памяти 14.12.2026",
+ "_not_trainable": [
+  "Aggression",
+  "Bravery",
+  "Determination",
+  "Influence",
+  "Consistency",
+  "ImportantMatches",
+  "Dirtiness",
+  "InjuryProneness",
+  "Versatility",
+  "Eccentricity",
+  "TendencyToPunch"
+ ]
+}

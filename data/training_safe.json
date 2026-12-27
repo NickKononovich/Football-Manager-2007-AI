@@ -1,0 +1,57 @@
+{
+ "CENTRE BACKS": {
+  "Strength": 7,
+  "Aerobic": 15,
+  "Goalkeeping": 0,
+  "Tactics": 20,
+  "Ball Control": 0,
+  "Defending": 19,
+  "Attacking": 16,
+  "Shooting": 5,
+  "Set Pieces": 0
+ },
+ "WIDE DEFENCE": {
+  "Strength": 7,
+  "Aerobic": 14,
+  "Goalkeeping": 0,
+  "Tactics": 20,
+  "Ball Control": 0,
+  "Defending": 18,
+  "Attacking": 19,
+  "Shooting": 6,
+  "Set Pieces": 2
+ },
+ "CENTRE MID": {
+  "Strength": 7,
+  "Aerobic": 9,
+  "Goalkeeping": 0,
+  "Tactics": 20,
+  "Ball Control": 15,
+  "Defending": 0,
+  "Attacking": 20,
+  "Shooting": 20,
+  "Set Pieces": 0
+ },
+ "WINGER": {
+  "Strength": 7,
+  "Aerobic": 10,
+  "Goalkeeping": 0,
+  "Tactics": 20,
+  "Ball Control": 13,
+  "Defending": 0,
+  "Attacking": 20,
+  "Shooting": 20,
+  "Set Pieces": 0
+ },
+ "ATTACKERS": {
+  "Strength": 7,
+  "Aerobic": 9,
+  "Goalkeeping": 0,
+  "Tactics": 20,
+  "Ball Control": 20,
+  "Defending": 0,
+  "Attacking": 12,
+  "Shooting": 20,
+  "Set Pieces": 15
+ }
+}

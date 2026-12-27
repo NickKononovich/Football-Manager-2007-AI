@@ -1,0 +1,43 @@
+{
+ "par": {
+  "shrink": 12,
+  "slope": 0.6,
+  "home": 0.423,
+  "total": 2.295
+ },
+ "matches": 139,
+ "freq": [
+  0.46,
+  0.23,
+  0.309
+ ],
+ "base_loss": 1.0582,
+ "check": {
+  "BLR_FIRST": {
+   "loss": 1.0017,
+   "hit": 0.5,
+   "err": 1.2,
+   "n": 28
+  },
+  "BLR_HIGHEST": {
+   "loss": 1.0684,
+   "hit": 0.452,
+   "err": 1.17,
+   "n": 42
+  }
+ },
+ "check_no_level": {
+  "BLR_FIRST": {
+   "loss": 1.0017,
+   "hit": 0.5,
+   "err": 1.2,
+   "n": 28
+  },
+  "BLR_HIGHEST": {
+   "loss": 1.0421,
+   "hit": 0.476,
+   "err": 1.18,
+   "n": 42
+  }
+ }
+}

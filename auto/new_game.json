@@ -1,0 +1,27 @@
+{
+  "_comment": "Новая игра FM2007. Запуск: python -I fmmod/auto/new_game.py [этот файл]. Без ИИ, без скриншотов.",
+  "database": "7.0.1 Update",
+  "nations": [
+    {
+      "name": "Belarus",
+      "lowest_league": "First League",
+      "mode": "Playable"
+    }
+  ],
+  "start_date": "Belarus (March 2006)",
+  "database_size": "Large",
+  "load_all_players_from": "ALL",
+  "use_real_players": true,
+  "attribute_masking": true,
+  "manager": {
+    "first_name": "Alex",
+    "last_name": "Manager",
+    "nationality": "Belarus",
+    "date_of_birth": "1.1.1980",
+    "past_experience": "Sunday League Footballer"
+  },
+  "club": "Baranovichi",
+  "club_nation": "Belarus",
+  "club_league": "First League",
+  "save_name": "Baranovichi Fair"
+}

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Барановичи · пульт мода FM2007</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app viz-root">
+  <nav class="tabs" id="tabs" aria-label="Разделы"></nav>
+  <header class="top">
+    <div class="brand">
+      <div class="title">Барановичи · пульт</div>
+      <div class="today" id="today" hidden></div>
+      <div class="pause" id="pause" hidden></div>
+      <div class="subtitle" id="subtitle">FM2007 · детерминированный менеджер</div>
+    </div>
+    <div id="demo-flag" class="demo-flag" hidden>ДЕМО-ДАННЫЕ · всё выдумано, игра не подключена</div>
+    <div class="pills" id="pills" data-tab="project"></div>
+    <div class="modes" id="modes"></div>
+  </header>
+
+  <section class="card" id="tiles" data-tab="club"></section>
+  <div class="pos-grid" id="position" data-tab="position"></div>
+
+  <section class="card" id="club-card" data-tab="club">
+    <h2>Клуб</h2>
+    <div id="club"></div>
+  </section>
+  <section class="card" id="me-card" data-tab="me">
+    <h2>Менеджер</h2>
+    <div id="me"></div>
+  </section>
+  <section class="card" id="match-card" data-tab="match">
+    <h2>Матч: что видит и решает скрипт</h2>
+    <p class="hint">Ползунок — любая минута матча. Вверх от линии — мы играли лучше, вниз — соперник. ⚽ гол, ⇄ замена, ◆ смена тактики, ◎ указания против игрока. Последний матч хранится до следующего.</p>
+    <div id="mv-now" class="mv-now" role="status"></div>
+    <div id="mview"></div>
+  </section>
+  <section class="card" id="review-card" data-tab="match">
+    <h2>Разбор последнего матча</h2>
+    <p class="hint">Считает скрипт после каждого матча: сравнивает с нашими же прошлыми играми. Опасность = удары + ключевые передачи + обводки + голы.</p>
+    <div id="review"></div>
+  </section>
+  <section class="card" id="schedule-card" data-tab="schedule">
+    <h2>Расписание сезона</h2>
+    <p class="hint">Все матчи этого сезона: сыгранные — со счётом, будущие — из календаря игры. Обновляется само каждые 30 секунд, после каждого матча.</p>
+    <div id="schedule"></div>
+  </section>
+  <section class="card" id="world-card" data-tab="world">
+    <h2>Рейтинги стран и высших лиг</h2>
+    <p class="hint">Снимок из памяти игры раз в неделю. Рейтинг страны — рейтинг лиги страны в игре (1–20); очки УЕФА — сумма за 5 прошлых сезонов (только Европа); высшая лига и её рейтинг турнира (1–20). Все лиги страны идут за её рейтингом: высшая равна рейтингу страны, остальные лиги и кубки — в пропорции базы. Стрелка — изменение за последнее годовое обновление; наведи на рейтинг страны — вся история по годам.</p>
+    <div id="world"></div>
+  </section>
+  <section class="card" id="formulas-card" data-tab="formulas">
+    <h2>Формулы: как устроена игра</h2>
+    <p class="hint">Нажми на вопрос. Справа видно, откуда ответ: из кода игры, из измерений или это наш мод.</p>
+    <div id="formulas"></div>
+  </section>
+  <section class="card" id="improve-card" data-tab="improve">
+    <h2>Топ-10: что улучшать в клубе</h2>
+    <p class="hint" id="improve-hint"></p>
+    <div id="improve"></div>
+  </section>
+  <section class="card" id="last10-card" data-tab="match">
+    <h2>Последние 10 матчей (скрипт)</h2>
+    <p class="hint">engine/season_review.py + match_analysis.py: итог, тренды, повторяющиеся проблемы; клик по матчу — разбор.</p>
+    <div id="last10"></div>
+  </section>
+  <section class="card" id="tactic-card" data-tab="match">
+    <h2>Тактика под следующего соперника</h2>
+    <div id="tactic"></div>
+  </section>
+  <section class="card" id="coach-card" data-tab="training">
+    <h2>Тренировки</h2>
+    <div id="coach"></div>
+  </section>
+
+  <section class="card" id="staff-card" data-tab="training">
+    <h2>Персонал: звёзды, слабые звенья и формулы</h2>
+    <p class="hint">Формулы из кода игры (0xBCCED0, 0x5A2EE0). Категорию ведёт лучший тренер; чем больше категорий на одном тренере, тем ниже балл каждой.</p>
+    <div id="staff" class="mgr-cols"></div>
+  </section>
+
+
+  <section class="card" id="board-card" data-tab="match">
+    <h2>Табло</h2>
+    <div id="match"></div>
+  </section>
+
+
+
+
+
+  <section class="card" id="squad-card" data-tab="squad">
+    <h2>Состав</h2>
+    <p class="hint" id="squad-hint"></p>
+    <div id="squad"></div>
+  </section>
+
+  <section class="card" id="prospects-card" data-tab="squad">
+    <h2>Растут к основе: самый высокий потолок</h2>
+    <p class="hint" id="prospects-hint"></p>
+    <div id="prospects"></div>
+  </section>
+
+  <details class="card sq-more" id="squad-more" data-tab="squad">
+    <summary><h2>Подробности</h2><span class="muted">поле, план по каждому игроку, дубль, оценки движка</span></summary>
+    <div class="sq-sub" id="pitch-card">
+      <h3>Первый состав на поле (скрипт)</h3>
+      <p class="hint" id="pitch-hint"></p>
+      <div id="pitch" class="pitch-wrap"></div><div id="pitch-info" class="pitch-info"></div>
+    </div>
+    <div class="sq-sub" id="plan-card">
+      <h3>План по каждому игроку (скрипт)</h3>
+      <p class="hint">engine/player_plan.py: роль, линия тренировок, сила, рост, в основе ли и следующее действие по правилам.</p>
+      <div id="plan"></div>
+    </div>
+    <div class="sq-sub" id="reserves-card">
+      <h3>Дубль: матчи</h3>
+      <div id="reserves"></div>
+    </div>
+    <div class="sq-sub" id="ratings-card">
+      <h3>Оценка игроков (движок)</h3>
+      <p class="hint" id="ratings-hint">engine/rating.py: сила в роли = взвешенные ключевые характеристики × знание позиции (1..20).</p>
+      <div id="ratings"></div>
+    </div>
+  </details>
+
+  <section class="card" id="prices-card" data-tab="transfers">
+    <h2>Сколько стоит игрок</h2>
+    <div id="prices"></div>
+  </section>
+  <section class="card" id="transfers-card" data-tab="transfers">
+    <h2>Трансферы и контракты (скрипт)</h2>
+    <p class="hint">engine/scout.py → signing.py (раз в неделю: интерес → требования → предложение) · contracts.py
+      (перспективным — полный контракт на 2–3 года). Подписания подтверждаются автоматически.</p>
+    <div id="transfers"></div>
+  </section>
+
+
+
+
+  <div class="grid two" data-tab="log">
+    <section class="card">
+      <div class="card-head">
+        <h2>Журнал</h2>
+        <div class="filters" id="filters" role="tablist" aria-label="Фильтр журнала"></div>
+      </div>
+      <div id="feed" class="feed"></div>
+    </section>
+    <section class="card">
+      <h2>Триггеры (условия, при которых движок действует сам)</h2>
+      <div id="triggers"></div>
+    </section>
+  </div>
+
+  <section class="card" id="aspects-card" data-tab="project">
+    <h2>Аспекты игры (каркас движка)</h2>
+    <p class="hint" id="aspects-hint">engine/day.py --status: у каждого аспекта — чтение, решение, действие.</p>
+    <div id="aspects"></div>
+  </section>
+
+  <section class="card" id="manager-card" data-tab="project">
+    <h2>Действия менеджера</h2>
+    <p class="hint" id="manager-hint">engine/manager.py: что движок умеет через API, что рекомендует сейчас и почему.</p>
+    <div class="mgr-cols" id="manager"></div>
+  </section>
+
+  <section class="card" data-tab="club">
+    <h2>Развитие</h2>
+    <div class="charts" id="charts"></div>
+    <div id="growth"></div>
+  </section>
+
+  <div class="grid two" data-tab="project">
+    <section class="card">
+      <h2>Вопросы о механиках</h2>
+      <p class="hint">Из <code>70_mod/QUESTIONS.md</code>. Ответ считается окончательным только после подтверждения кодом игры или замером.</p>
+      <div id="questions"></div>
+    </section>
+    <section class="card">
+      <h2>Прогресс проекта</h2>
+      <p class="hint">Реальные данные: этапы из <code>70_mod/ROADMAP.md</code>, состояние анализа Ghidra.</p>
+      <div id="project"></div>
+    </section>
+  </div>
+
+  <footer class="foot" id="foot"></footer>
+</div>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="/staff.js"></script>
+<script src="/position.js"></script>
+<script src="/app.js"></script>
+<script src="/match.js"></script>
+<script src="/review.js"></script>
+<script src="/club.js"></script>
+<script src="/me.js"></script>
+<script src="/skills_ru.js"></script>
+<script src="/formulas.js"></script>
+<script src="/squad.js"></script>
+<script src="/world.js"></script>
+<script src="/prices.js"></script>
+<script src="/schedule.js"></script>
+<script src="/tabs.js"></script>
+<script>mvPoll();</script>
+</body>
+</html>
